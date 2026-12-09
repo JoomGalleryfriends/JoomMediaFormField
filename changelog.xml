@@ -1,3 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelogs>
+	<changelog>
+		<element>joommediaformfield</element>
+		<type>plugin</type>
+		<version>2.0.0</version>
+		<addition>
+			<item>Button "Choose from JoomGallery" next to Select in the Intro Image and Full Article Image fields, backend and frontend editing</item>
+			<item>Uses the image picker of JoomGallery (thumbnails, search, category filter, pages)</item>
+			<item>The chosen image goes into the core media field with width and height, so preview and output keep working</item>
+			<item>Option for the image type: detail (default), original or thumbnail</item>
+			<item>English and Dutch language files</item>
+			<item>Update server and changelog</item>
+		</addition>
+		<remove>
+			<item>Override of the Joomla 3 core media field</item>
+		</remove>
+	</changelog>
 </changelogs>
