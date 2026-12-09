@@ -2,12 +2,12 @@
 <extension type="plugin" group="system" method="upgrade">
   <name>plg_system_joommediaformfield</name>
   <author>JoomGallery::ProjectTeam</author>
-  <creationDate>21.05.2016</creationDate>
+  <creationDate>December 2026</creationDate>
   <copyright>Copyright (C) 2016 - 2026 JoomGallery::ProjectTeam</copyright>
   <license>GNU General Public License version 2 or later; see LICENSE</license>
   <authorEmail>team@joomgallery.net</authorEmail>
   <authorUrl>www.joomgallery.net</authorUrl>
-  <version>1.0</version>
+  <version>2.0.0</version>
   <description>PLG_SYSTEM_JOOMMEDIAFORMFIELD_XML_DESCRIPTION</description>
   <namespace path="src">JoomGallery\Plugin\System\JoomMediaFormField</namespace>
   <files>

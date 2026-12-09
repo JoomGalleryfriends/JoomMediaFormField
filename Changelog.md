@@ -1,4 +1,4 @@
-Unreleased  
+V2.0.0 December 2026  
 New: Button "Choose from JoomGallery" next to Select in the Intro Image and Full Article Image fields, backend and frontend editing  
 New: Uses the image picker of JoomGallery (thumbnails, search, category filter, pages)  
 New: The chosen image goes into the core media field with width and height, so preview and output keep working  
