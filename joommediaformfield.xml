@@ -1,19 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<extension version="3.0" type="plugin" group="system" method="upgrade">
-  <name>Joom Media Form Field</name>
+<extension type="plugin" group="system" method="upgrade">
+  <name>plg_system_joommediaformfield</name>
   <author>JoomGallery::ProjectTeam</author>
   <creationDate>21.05.2016</creationDate>
-  <copyright>Copyright (C) 2016 JoomGallery::ProjectTeam</copyright>
-  <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+  <copyright>Copyright (C) 2016 - 2026 JoomGallery::ProjectTeam</copyright>
+  <license>GNU General Public License version 2 or later; see LICENSE</license>
   <authorEmail>team@joomgallery.net</authorEmail>
   <authorUrl>www.joomgallery.net</authorUrl>
   <version>1.0</version>
-  <description>Adds a button to the media form field of Joomla to be able select images from JoomGallery.</description>
+  <description>PLG_SYSTEM_JOOMMEDIAFORMFIELD_XML_DESCRIPTION</description>
+  <namespace path="src">JoomGallery\Plugin\System\JoomMediaFormField</namespace>
   <files>
-    <filename plugin="joommediaformfield">joommediaformfield.php</filename>
-    <filename>media.php</filename>
+    <folder plugin="joommediaformfield">services</folder>
+    <folder>src</folder>
   </files>
+  <media destination="plg_system_joommediaformfield" folder="media">
+    <folder>js</folder>
+  </media>
+  <languages folder="language">
+    <language tag="en-GB">en-GB/plg_system_joommediaformfield.ini</language>
+    <language tag="en-GB">en-GB/plg_system_joommediaformfield.sys.ini</language>
+    <language tag="nl-NL">nl-NL/plg_system_joommediaformfield.ini</language>
+    <language tag="nl-NL">nl-NL/plg_system_joommediaformfield.sys.ini</language>
+  </languages>
+  <changelogurl>https://raw.githubusercontent.com/Tazzios/JoomMediaFormField/main/changelog.xml</changelogurl>
   <updateservers>
-    <server type="collection" priority="1" name="JoomGallery Update Service">http://www.en.joomgallery.net/components/com_newversion/xml/extensions3.xml</server>
+    <server type="extension" priority="1" name="JoomGallery Media Form Field">https://raw.githubusercontent.com/Tazzios/JoomMediaFormField/main/updates.xml</server>
   </updateservers>
+  <config>
+    <fields name="params">
+      <fieldset name="basic">
+        <field
+          name="imagetype"
+          type="list"
+          label="PLG_SYSTEM_JOOMMEDIAFORMFIELD_FIELD_IMAGETYPE_LABEL"
+          description="PLG_SYSTEM_JOOMMEDIAFORMFIELD_FIELD_IMAGETYPE_DESC"
+          default="detail"
+          validate="options"
+          >
+          <option value="detail">PLG_SYSTEM_JOOMMEDIAFORMFIELD_IMAGETYPE_DETAIL</option>
+          <option value="original">PLG_SYSTEM_JOOMMEDIAFORMFIELD_IMAGETYPE_ORIGINAL</option>
+          <option value="thumbnail">PLG_SYSTEM_JOOMMEDIAFORMFIELD_IMAGETYPE_THUMBNAIL</option>
+        </field>
+      </fieldset>
+    </fields>
+  </config>
 </extension>
